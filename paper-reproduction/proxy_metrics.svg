@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+  <title id="title">Phase 2 proxy held-out metrics</title>
+  <desc id="desc">Measured classification accuracies and regression NRMSE from 107 held-out intervals in the synthetic five-label proxy dataset. Not an exact Table 2 reproduction.</desc>
+  <rect width="900" height="460" fill="#0b1220" rx="12"/>
+  <text x="36" y="42" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="22" font-weight="700">Phase 2 proxy holdout metrics</text>
+  <text x="36" y="68" fill="#a9bacb" font-family="Arial,sans-serif" font-size="13">107 chronological test intervals · five-label synthetic proxy · not a Table 2 reproduction</text>
+  <text x="36" y="112" fill="#dce8f2" font-family="Arial,sans-serif" font-size="16" font-weight="700">Classification accuracy</text>
+  <text x="36" y="148" fill="#dce8f2" font-family="Arial,sans-serif" font-size="13">RF dominant appliance</text>
+  <rect x="230" y="132" width="500" height="22" rx="4" fill="#1d2a3a"/>
+  <rect x="230" y="132" width="500" height="22" rx="4" fill="#47d7a0"/>
+  <text x="748" y="149" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="13">100.0%</text>
+  <text x="36" y="190" fill="#dce8f2" font-family="Arial,sans-serif" font-size="13">LogReg anomaly</text>
+  <rect x="230" y="174" width="500" height="22" rx="4" fill="#1d2a3a"/>
+  <rect x="230" y="174" width="388.0" height="22" rx="4" fill="#f2b84b"/>
+  <text x="636" y="191" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="13">77.6%</text>
+  <text x="230" y="216" fill="#a9bacb" font-family="Arial,sans-serif" font-size="11">LogReg positive-class precision / recall / F1: 0 / 0 / 0; threshold z &gt; 2 fired 0 times.</text>
+  <text x="36" y="270" fill="#dce8f2" font-family="Arial,sans-serif" font-size="16" font-weight="700">Regression NRMSE (lower is better)</text>
+  <text x="36" y="306" fill="#dce8f2" font-family="Arial,sans-serif" font-size="13">XGBoost dominant power</text>
+  <rect x="230" y="290" width="500" height="22" rx="4" fill="#1d2a3a"/>
+  <rect x="230" y="290" width="17.5" height="22" rx="4" fill="#57a9ff"/>
+  <text x="258" y="307" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="13">3.49% (RMSE 31.43 W)</text>
+  <text x="36" y="348" fill="#dce8f2" font-family="Arial,sans-serif" font-size="13">LSTM aggregate, +6h</text>
+  <rect x="230" y="332" width="500" height="22" rx="4" fill="#1d2a3a"/>
+  <rect x="230" y="332" width="134.9" height="22" rx="4" fill="#bb8cff"/>
+  <text x="376" y="349" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="13">26.97% (RMSE 295.31 W)</text>
+  <text x="36" y="400" fill="#a9bacb" font-family="Arial,sans-serif" font-size="12">HMM accuracy not available: no ground-truth regime labels. Source: evaluation_metrics.json.</text>
+</svg>
