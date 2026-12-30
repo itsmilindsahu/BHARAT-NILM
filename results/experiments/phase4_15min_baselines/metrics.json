@@ -1,0 +1,3566 @@
+{
+  "config": "configs\\phase4_15min_baselines.json",
+  "dataset_manifest": "results/data/ukdale_15min_common_appliances_with_max/manifest.json",
+  "threshold_metadata": "configs/ukdale_appliance_metadata.json",
+  "research_question_scope": "15-minute unseen-house power regression plus calibrated interval-event detection; event labels use any observed 6-second threshold crossing within bin",
+  "models": [
+    "always_off",
+    "training_mean_power",
+    "random_forest",
+    "xgboost"
+  ],
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 16.98237896226771,
+        "rmse": 80.76922917890992,
+        "nrmse": 4.756060935771543,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7238,
+        "positive_support": 7238,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 35.62773169898176,
+        "rmse": 79.18819150277086,
+        "nrmse": 4.6629622197640925,
+        "energy_error": 0.35085757534247347
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 7238,
+        "fp": 132627,
+        "fn": 0,
+        "positive_support": 7238,
+        "predicted_positive": 139865,
+        "precision": 0.05174990169091624,
+        "recall": 1.0,
+        "f1": 0.09840723846556494
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 185.0878124862077,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 22.130067597630358,
+        "rmse": 78.95147498735712,
+        "nrmse": 4.649023270695785,
+        "energy_error": 0.5160678167620384
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 3386,
+        "fp": 3158,
+        "fn": 3852,
+        "positive_support": 7238,
+        "predicted_positive": 6544,
+        "precision": 0.5174205378973105,
+        "recall": 0.46780878695772316,
+        "f1": 0.4913655492671601
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 112.24424447771077,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 22.03145228370358,
+        "rmse": 78.55631895837102,
+        "nrmse": 4.625754679771977,
+        "energy_error": 0.5052641825654463
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 4330,
+        "fp": 4689,
+        "fn": 2908,
+        "positive_support": 7238,
+        "predicted_positive": 9019,
+        "precision": 0.4800975717928817,
+        "recall": 0.5982315556783642,
+        "f1": 0.5326936089069324
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 111.54129212564881,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 22.197231441144076,
+        "rmse": 79.52382617045743,
+        "nrmse": 4.6827259212120635,
+        "energy_error": 0.5220232726613683
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 4418,
+        "fp": 4757,
+        "fn": 2820,
+        "positive_support": 7238,
+        "predicted_positive": 9175,
+        "precision": 0.4815258855585831,
+        "recall": 0.6103896103896104,
+        "f1": 0.5383537439834277
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 208.84686279296875,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 20.557372345687252,
+        "rmse": 71.99203313763026,
+        "nrmse": 4.239219563854141,
+        "energy_error": 0.3835162442874859
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 2967,
+        "fp": 2133,
+        "fn": 4271,
+        "positive_support": 7238,
+        "predicted_positive": 5100,
+        "precision": 0.581764705882353,
+        "recall": 0.40991986736667585,
+        "f1": 0.4809531528610796
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 185.39495849609375,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 20.461677406737685,
+        "rmse": 71.91611113224835,
+        "nrmse": 4.234748929583724,
+        "energy_error": 0.36843344000073536
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 3127,
+        "fp": 2421,
+        "fn": 4111,
+        "positive_support": 7238,
+        "predicted_positive": 5548,
+        "precision": 0.5636265320836338,
+        "recall": 0.4320254213871235,
+        "f1": 0.4891287345534178
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 189.68612670898438,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 16844,
+      "n_calibration": 2756,
+      "n_test": 139865,
+      "fit_rows_dropped_missing": 5264,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11425,
+      "regression": {
+        "n": 139865,
+        "mae": 20.5201224372956,
+        "rmse": 72.47561681362887,
+        "nrmse": 4.267695178317407,
+        "energy_error": 0.37837892603373013
+      },
+      "state": {
+        "n": 139865,
+        "threshold": 0.5,
+        "tp": 3128,
+        "fp": 2383,
+        "fn": 4110,
+        "positive_support": 7238,
+        "predicted_positive": 5511,
+        "precision": 0.5675920885501724,
+        "recall": 0.43216358109975134,
+        "f1": 0.4907051533453604
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 8.440205240493253,
+        "rmse": 53.778101899244966,
+        "nrmse": 6.371658077843392,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 6527,
+        "positive_support": 6527,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 32.476045871089795,
+        "rmse": 56.774133674994225,
+        "nrmse": 6.726629514008867,
+        "energy_error": 2.376871464296761
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 6527,
+        "fp": 134963,
+        "fn": 0,
+        "positive_support": 6527,
+        "predicted_positive": 141490,
+        "precision": 0.04613046858435225,
+        "recall": 1.0,
+        "f1": 0.0881925724747833
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 72.79805869867533,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.09559053320665,
+        "rmse": 54.543146174235204,
+        "nrmse": 6.4623009299057825,
+        "energy_error": 1.1078570286770153
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 958,
+        "fp": 3157,
+        "fn": 5569,
+        "positive_support": 6527,
+        "predicted_positive": 4115,
+        "precision": 0.2328068043742406,
+        "recall": 0.14677493488585874,
+        "f1": 0.18004134561172713
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 69.88047778606465,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.09934140822182,
+        "rmse": 54.56147666538213,
+        "nrmse": 6.464472736233309,
+        "energy_error": 1.1119257733519763
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 1176,
+        "fp": 3758,
+        "fn": 5351,
+        "positive_support": 6527,
+        "predicted_positive": 4934,
+        "precision": 0.23834616943656262,
+        "recall": 0.18017465910831928,
+        "f1": 0.20521769479103044
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 81.96175892835346,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.14302653073584,
+        "rmse": 54.67299975251013,
+        "nrmse": 6.477686050832929,
+        "energy_error": 1.117034541361359
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 739,
+        "fp": 2366,
+        "fn": 5788,
+        "positive_support": 6527,
+        "predicted_positive": 3105,
+        "precision": 0.23800322061191626,
+        "recall": 0.11322200091925846,
+        "f1": 0.1534468438538206
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 64.57341003417969,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.62068087590123,
+        "rmse": 53.97754147486401,
+        "nrmse": 6.395287784697226,
+        "energy_error": 1.2102965867388875
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 402,
+        "fp": 1718,
+        "fn": 6125,
+        "positive_support": 6527,
+        "predicted_positive": 2120,
+        "precision": 0.18962264150943398,
+        "recall": 0.06159031714417037,
+        "f1": 0.09298022435526772
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 56.89948272705078,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.57685902582392,
+        "rmse": 53.89839985483233,
+        "nrmse": 6.385911043518944,
+        "energy_error": 1.2087671449474775
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 853,
+        "fp": 3048,
+        "fn": 5674,
+        "positive_support": 6527,
+        "predicted_positive": 3901,
+        "precision": 0.21866188156882851,
+        "recall": 0.13068791175118738,
+        "f1": 0.16359800537015726
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 69.97682189941406,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 17492,
+      "n_calibration": 5284,
+      "n_test": 141490,
+      "fit_rows_dropped_missing": 4616,
+      "calibration_rows_dropped_missing": 245,
+      "test_rows_dropped_missing": 9800,
+      "regression": {
+        "n": 141490,
+        "mae": 21.572080748796658,
+        "rmse": 53.92559768478387,
+        "nrmse": 6.3891334568580245,
+        "energy_error": 1.2058321223299784
+      },
+      "state": {
+        "n": 141490,
+        "threshold": 0.5,
+        "tp": 238,
+        "fp": 1188,
+        "fn": 6289,
+        "positive_support": 6527,
+        "predicted_positive": 1426,
+        "precision": 0.16690042075736325,
+        "recall": 0.036463919105255094,
+        "f1": 0.05985162831635861
+      }
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 8.183170352458001,
+        "rmse": 55.18031606396283,
+        "nrmse": 6.74314644413924,
+        "energy_error": 1.0
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 8.840819667601165,
+        "rmse": 55.07567271931494,
+        "nrmse": 6.7303588153669205,
+        "energy_error": 0.9097833898679001
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 9.01731513023219,
+        "rmse": 54.47717125598954,
+        "nrmse": 6.65722072370473,
+        "energy_error": 0.8614158434619928
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 9.071930839608845,
+        "rmse": 54.48938833509163,
+        "nrmse": 6.65871367552852,
+        "energy_error": 0.8544230556681612
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 9.019974036905824,
+        "rmse": 54.41266309348996,
+        "nrmse": 6.649337695523579,
+        "energy_error": 0.8586490896062046
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 8.910709954697712,
+        "rmse": 54.608777560019064,
+        "nrmse": 6.673303280753049,
+        "energy_error": 0.8808289010470406
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 8.905662237327022,
+        "rmse": 54.542553040132965,
+        "nrmse": 6.665210510221123,
+        "energy_error": 0.8787705810266947
+      },
+      "state": null
+    },
+    {
+      "fold": 1,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        2,
+        5
+      ],
+      "test_house": 1,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": null,
+      "prediction_cutoff_w_fit_on_training_calibration_only": null,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 14052,
+      "n_calibration": 2756,
+      "n_test": 140205,
+      "fit_rows_dropped_missing": 8056,
+      "calibration_rows_dropped_missing": 2773,
+      "test_rows_dropped_missing": 11085,
+      "regression": {
+        "n": 140205,
+        "mae": 8.918479322047324,
+        "rmse": 54.54107847578781,
+        "nrmse": 6.6650303154699895,
+        "energy_error": 0.877061273393307
+      },
+      "state": null
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 28.259536782453182,
+        "rmse": 127.33948095753746,
+        "nrmse": 4.506071063295159,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 720,
+        "positive_support": 720,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 41.01096129537833,
+        "rmse": 124.7368370056031,
+        "nrmse": 4.413973164735463,
+        "energy_error": 0.422472095574179
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 720,
+        "fp": 12168,
+        "fn": 0,
+        "positive_support": 720,
+        "predicted_positive": 12888,
+        "precision": 0.055865921787709494,
+        "recall": 1.0,
+        "f1": 0.10582010582010581
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 81.51483453135478,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 24.751829096374728,
+        "rmse": 93.01563574648904,
+        "nrmse": 3.291477721752467,
+        "energy_error": 0.3451134371178343
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 544,
+        "fp": 422,
+        "fn": 176,
+        "positive_support": 720,
+        "predicted_positive": 966,
+        "precision": 0.5631469979296067,
+        "recall": 0.7555555555555555,
+        "f1": 0.6453143534994069
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 76.11264707581554,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 24.660744719838203,
+        "rmse": 92.6404700028612,
+        "nrmse": 3.278202000125608,
+        "energy_error": 0.34016040853287893
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 551,
+        "fp": 439,
+        "fn": 169,
+        "positive_support": 720,
+        "predicted_positive": 990,
+        "precision": 0.5565656565656566,
+        "recall": 0.7652777777777777,
+        "f1": 0.6444444444444445
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 79.23498493517361,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 24.560474620045262,
+        "rmse": 92.20040800857146,
+        "nrmse": 3.2626298413291837,
+        "energy_error": 0.33971611049914224
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 550,
+        "fp": 425,
+        "fn": 170,
+        "positive_support": 720,
+        "predicted_positive": 975,
+        "precision": 0.5641025641025641,
+        "recall": 0.7638888888888888,
+        "f1": 0.6489675516224189
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 88.28377532958984,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 25.0977448002249,
+        "rmse": 92.15447771286601,
+        "nrmse": 3.26100453883187,
+        "energy_error": 0.3804405212692512
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 517,
+        "fp": 404,
+        "fn": 203,
+        "positive_support": 720,
+        "predicted_positive": 921,
+        "precision": 0.5613463626492943,
+        "recall": 0.7180555555555556,
+        "f1": 0.6301035953686777
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 91.53910827636719,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 24.976493762369667,
+        "rmse": 92.21777495805763,
+        "nrmse": 3.263244393139423,
+        "energy_error": 0.38454194026358335
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 506,
+        "fp": 353,
+        "fn": 214,
+        "positive_support": 720,
+        "predicted_positive": 859,
+        "precision": 0.5890570430733411,
+        "recall": 0.7027777777777777,
+        "f1": 0.6409119696010133
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 90.87913513183594,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 117939,
+      "n_calibration": 28638,
+      "n_test": 12888,
+      "fit_rows_dropped_missing": 13245,
+      "calibration_rows_dropped_missing": 4159,
+      "test_rows_dropped_missing": 2058,
+      "regression": {
+        "n": 12888,
+        "mae": 25.046221996703256,
+        "rmse": 92.30482996633627,
+        "nrmse": 3.266324946403576,
+        "energy_error": 0.3834682808740118
+      },
+      "state": {
+        "n": 12888,
+        "threshold": 0.5,
+        "tp": 510,
+        "fp": 377,
+        "fn": 210,
+        "positive_support": 720,
+        "predicted_positive": 887,
+        "precision": 0.5749718151071026,
+        "recall": 0.7083333333333334,
+        "f1": 0.6347230864965775
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 6.447551509366938,
+        "rmse": 39.89320178840281,
+        "nrmse": 6.187341307850953,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 376,
+        "positive_support": 376,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 17.676783016347766,
+        "rmse": 39.808047372915546,
+        "nrmse": 6.174134059275496,
+        "energy_error": 0.9147343450789287
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 376,
+        "fp": 9722,
+        "fn": 0,
+        "positive_support": 376,
+        "predicted_positive": 10098,
+        "precision": 0.03723509605862547,
+        "recall": 1.0,
+        "f1": 0.07179683024632423
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 68.09380639079765,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 14.174538520367312,
+        "rmse": 44.802949418405845,
+        "nrmse": 6.948831560836167,
+        "energy_error": 0.6160674869665981
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 60,
+        "fp": 343,
+        "fn": 316,
+        "positive_support": 376,
+        "predicted_positive": 403,
+        "precision": 0.1488833746898263,
+        "recall": 0.1595744680851064,
+        "f1": 0.1540436456996149
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 67.89670258058919,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 14.262512472221488,
+        "rmse": 45.209798131815276,
+        "nrmse": 7.01193283467917,
+        "energy_error": 0.6111251297668074
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 58,
+        "fp": 338,
+        "fn": 318,
+        "positive_support": 376,
+        "predicted_positive": 396,
+        "precision": 0.14646464646464646,
+        "recall": 0.15425531914893617,
+        "f1": 0.15025906735751296
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 66.75904837067132,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 13.949273941593512,
+        "rmse": 44.19532609202447,
+        "nrmse": 6.854590619061818,
+        "energy_error": 0.5749520295112168
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 64,
+        "fp": 332,
+        "fn": 312,
+        "positive_support": 376,
+        "predicted_positive": 396,
+        "precision": 0.16161616161616163,
+        "recall": 0.1702127659574468,
+        "f1": 0.16580310880829016
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 54.33905792236328,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 13.452803597460122,
+        "rmse": 40.14277814035464,
+        "nrmse": 6.226050010152788,
+        "energy_error": 0.4583686190034957
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 64,
+        "fp": 390,
+        "fn": 312,
+        "positive_support": 376,
+        "predicted_positive": 454,
+        "precision": 0.14096916299559473,
+        "recall": 0.1702127659574468,
+        "f1": 0.15421686746987953
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 52.52475357055664,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 13.383459138054747,
+        "rmse": 40.150739988213566,
+        "nrmse": 6.22728487393749,
+        "energy_error": 0.44692824517333685
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 65,
+        "fp": 389,
+        "fn": 311,
+        "positive_support": 376,
+        "predicted_positive": 454,
+        "precision": 0.14317180616740088,
+        "recall": 0.17287234042553193,
+        "f1": 0.1566265060240964
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 110.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 74.8652572631836,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 122732,
+      "n_calibration": 31436,
+      "n_test": 10098,
+      "fit_rows_dropped_missing": 8452,
+      "calibration_rows_dropped_missing": 1361,
+      "test_rows_dropped_missing": 4848,
+      "regression": {
+        "n": 10098,
+        "mae": 13.400668308956117,
+        "rmse": 40.08241623062512,
+        "nrmse": 6.216688020622059,
+        "energy_error": 0.4520634575012176
+      },
+      "state": {
+        "n": 10098,
+        "threshold": 0.5,
+        "tp": 48,
+        "fp": 210,
+        "fn": 328,
+        "positive_support": 376,
+        "predicted_positive": 258,
+        "precision": 0.18604651162790697,
+        "recall": 0.1276595744680851,
+        "f1": 0.15141955835962145
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 0.644452656748083,
+        "rmse": 6.910547931414692,
+        "nrmse": 10.723127384229295,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 12,
+        "positive_support": 12,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 8.116164720809959,
+        "rmse": 10.142584285939497,
+        "nrmse": 15.738292300817125,
+        "energy_error": 11.563234134425857
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 12,
+        "fp": 10084,
+        "fn": 0,
+        "positive_support": 12,
+        "predicted_positive": 10096,
+        "precision": 0.0011885895404120444,
+        "recall": 1.0,
+        "f1": 0.002374356944994064
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 130.27115790384826,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.445979809918485,
+        "rmse": 30.543051667433843,
+        "nrmse": 47.393786568519246,
+        "energy_error": 10.11810022039575
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 2,
+        "fp": 174,
+        "fn": 10,
+        "positive_support": 12,
+        "predicted_positive": 176,
+        "precision": 0.011363636363636364,
+        "recall": 0.16666666666666666,
+        "f1": 0.02127659574468085
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 78.78765767195053,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.4583779028437185,
+        "rmse": 30.44082028205146,
+        "nrmse": 47.2351536816626,
+        "energy_error": 10.121717160726483
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 2,
+        "fp": 371,
+        "fn": 10,
+        "positive_support": 12,
+        "predicted_positive": 373,
+        "precision": 0.005361930294906166,
+        "recall": 0.16666666666666666,
+        "f1": 0.01038961038961039
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 114.80039321916894,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.600493937964444,
+        "rmse": 31.208065068398437,
+        "nrmse": 48.42569076505132,
+        "energy_error": 10.354610006665165
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 2,
+        "fp": 226,
+        "fn": 10,
+        "positive_support": 12,
+        "predicted_positive": 228,
+        "precision": 0.008771929824561403,
+        "recall": 0.16666666666666666,
+        "f1": 0.016666666666666666
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 81.1911849975586,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.004301202141119,
+        "rmse": 25.687601705178963,
+        "nrmse": 39.85956367190563,
+        "energy_error": 9.460461366086008
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 2,
+        "fp": 340,
+        "fn": 10,
+        "positive_support": 12,
+        "predicted_positive": 342,
+        "precision": 0.005847953216374269,
+        "recall": 0.16666666666666666,
+        "f1": 0.011299435028248588
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 105.63215637207031,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.015246186723065,
+        "rmse": 26.038032895812535,
+        "nrmse": 40.40332927976557,
+        "energy_error": 9.51807592257428
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 1,
+        "fp": 180,
+        "fn": 11,
+        "positive_support": 12,
+        "predicted_positive": 181,
+        "precision": 0.0055248618784530384,
+        "recall": 0.08333333333333333,
+        "f1": 0.010362694300518135
+      }
+    },
+    {
+      "fold": 2,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        5
+      ],
+      "test_house": 2,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 86.1984634399414,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 118394,
+      "n_calibration": 28523,
+      "n_test": 10096,
+      "fit_rows_dropped_missing": 12790,
+      "calibration_rows_dropped_missing": 4274,
+      "test_rows_dropped_missing": 4850,
+      "regression": {
+        "n": 10096,
+        "mae": 7.012249453138661,
+        "rmse": 25.864861149946538,
+        "nrmse": 40.13461792594817,
+        "energy_error": 9.461197352933533
+      },
+      "state": {
+        "n": 10096,
+        "threshold": 0.5,
+        "tp": 2,
+        "fp": 302,
+        "fn": 10,
+        "positive_support": 12,
+        "predicted_positive": 304,
+        "precision": 0.006578947368421052,
+        "recall": 0.16666666666666666,
+        "f1": 0.012658227848101266
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 12.584867458731196,
+        "rmse": 66.76868885892051,
+        "nrmse": 5.305474140102873,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 214,
+        "positive_support": 214,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 25.230701341946766,
+        "rmse": 65.76748624818617,
+        "nrmse": 5.225918068970815,
+        "energy_error": 0.4026956819924076
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 214,
+        "fp": 6498,
+        "fn": 0,
+        "positive_support": 214,
+        "predicted_positive": 6712,
+        "precision": 0.03188319427890346,
+        "recall": 1.0,
+        "f1": 0.061796130522668205
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 82.56483133669727,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 22.619726833336994,
+        "rmse": 63.51560076780669,
+        "nrmse": 5.046982097832147,
+        "energy_error": 0.7338807296864543
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 142,
+        "fp": 372,
+        "fn": 72,
+        "positive_support": 214,
+        "predicted_positive": 514,
+        "precision": 0.27626459143968873,
+        "recall": 0.6635514018691588,
+        "f1": 0.3901098901098901
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 76.98606689977996,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 22.663617980842304,
+        "rmse": 63.13962807542818,
+        "nrmse": 5.017107115547954,
+        "energy_error": 0.7463646113699852
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 150,
+        "fp": 403,
+        "fn": 64,
+        "positive_support": 214,
+        "predicted_positive": 553,
+        "precision": 0.27124773960216997,
+        "recall": 0.7009345794392523,
+        "f1": 0.39113428943937417
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 67.69429204336289,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 23.198769476762024,
+        "rmse": 64.15652145183006,
+        "nrmse": 5.097909982939011,
+        "energy_error": 0.7868028138981021
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 159,
+        "fp": 505,
+        "fn": 55,
+        "positive_support": 214,
+        "predicted_positive": 664,
+        "precision": 0.2394578313253012,
+        "recall": 0.7429906542056075,
+        "f1": 0.3621867881548975
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 94.41027069091797,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 20.71521419758131,
+        "rmse": 57.95930952104696,
+        "nrmse": 4.605476355719237,
+        "energy_error": 0.5365610755362763
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 120,
+        "fp": 245,
+        "fn": 94,
+        "positive_support": 214,
+        "predicted_positive": 365,
+        "precision": 0.3287671232876712,
+        "recall": 0.5607476635514018,
+        "f1": 0.41450777202072536
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 89.85310363769531,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 20.870204813867517,
+        "rmse": 57.7415229145278,
+        "nrmse": 4.5881709206613515,
+        "energy_error": 0.5505461808298409
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 131,
+        "fp": 263,
+        "fn": 83,
+        "positive_support": 214,
+        "predicted_positive": 394,
+        "precision": 0.33248730964467005,
+        "recall": 0.6121495327102804,
+        "f1": 0.4309210526315789
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "kettle",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 2000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 103.27803039550781,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 121359,
+      "n_calibration": 31394,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 11629,
+      "calibration_rows_dropped_missing": 1854,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 21.079615910900348,
+        "rmse": 57.81876831654567,
+        "nrmse": 4.594308879783383,
+        "energy_error": 0.5676946144577574
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 114,
+        "fp": 196,
+        "fn": 100,
+        "positive_support": 214,
+        "predicted_positive": 310,
+        "precision": 0.36774193548387096,
+        "recall": 0.5327102803738317,
+        "f1": 0.4351145038167939
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 45.23327301028327,
+        "rmse": 50.13499086609653,
+        "nrmse": 1.1083653145041905,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 58,
+        "positive_support": 58,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 37.83773636943774,
+        "rmse": 41.90491320985204,
+        "nrmse": 0.9264178871231679,
+        "energy_error": 0.7935845457075014
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 58,
+        "fp": 12620,
+        "fn": 0,
+        "positive_support": 58,
+        "predicted_positive": 12678,
+        "precision": 0.004574854077930273,
+        "recall": 1.0,
+        "f1": 0.009108040201005025
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 70.24686134393441,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 39.72567857882199,
+        "rmse": 46.69633619156338,
+        "nrmse": 1.032344844489752,
+        "energy_error": 0.6678556301348118
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 16,
+        "fp": 587,
+        "fn": 42,
+        "positive_support": 58,
+        "predicted_positive": 603,
+        "precision": 0.026533996683250415,
+        "recall": 0.27586206896551724,
+        "f1": 0.048411497730711045
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 63.56950248841684,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 39.91575223550443,
+        "rmse": 46.73799387099296,
+        "nrmse": 1.0332657966264702,
+        "energy_error": 0.6646066139837131
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 15,
+        "fp": 721,
+        "fn": 43,
+        "positive_support": 58,
+        "predicted_positive": 736,
+        "precision": 0.020380434782608696,
+        "recall": 0.25862068965517243,
+        "f1": 0.037783375314861464
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 58.40016619292413,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 39.61890528992461,
+        "rmse": 46.655967995212826,
+        "nrmse": 1.0314523997546259,
+        "energy_error": 0.6636037390560362
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 17,
+        "fp": 800,
+        "fn": 41,
+        "positive_support": 58,
+        "predicted_positive": 817,
+        "precision": 0.0208078335373317,
+        "recall": 0.29310344827586204,
+        "f1": 0.038857142857142854
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 61.34178161621094,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 36.75386540232059,
+        "rmse": 42.092157729947694,
+        "nrmse": 0.9305574177747102,
+        "energy_error": 0.7004725535021603
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 13,
+        "fp": 412,
+        "fn": 45,
+        "positive_support": 58,
+        "predicted_positive": 425,
+        "precision": 0.03058823529411765,
+        "recall": 0.22413793103448276,
+        "f1": 0.053830227743271224
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 55.8439826965332,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 36.66849491163393,
+        "rmse": 42.02257416708825,
+        "nrmse": 0.9290190908257931,
+        "energy_error": 0.7007205044561204
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 13,
+        "fp": 491,
+        "fn": 45,
+        "positive_support": 58,
+        "predicted_positive": 504,
+        "precision": 0.025793650793650792,
+        "recall": 0.22413793103448276,
+        "f1": 0.046263345195729534
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "microwave",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 200.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 55.61712646484375,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119924,
+      "n_calibration": 31664,
+      "n_test": 12678,
+      "fit_rows_dropped_missing": 13064,
+      "calibration_rows_dropped_missing": 1584,
+      "test_rows_dropped_missing": 13,
+      "regression": {
+        "n": 12678,
+        "mae": 36.791703943388264,
+        "rmse": 42.083519249399885,
+        "nrmse": 0.9303664415314955,
+        "energy_error": 0.698748203891349
+      },
+      "state": {
+        "n": 12678,
+        "threshold": 0.5,
+        "tp": 13,
+        "fp": 549,
+        "fn": 45,
+        "positive_support": 58,
+        "predicted_positive": 562,
+        "precision": 0.023131672597864767,
+        "recall": 0.22413793103448276,
+        "f1": 0.041935483870967745
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "always_off",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 0.7748127850480124,
+        "rmse": 11.04663435809757,
+        "nrmse": 14.257165822854935,
+        "energy_error": 1.0
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 29,
+        "positive_support": 29,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "seed": null,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 0.0,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 8.445524650519891,
+        "rmse": 13.206306820203094,
+        "nrmse": 17.044513300570724,
+        "energy_error": 9.394075598639255
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 29,
+        "fp": 6683,
+        "fn": 0,
+        "positive_support": 29,
+        "predicted_positive": 6712,
+        "precision": 0.00432061978545888,
+        "recall": 1.0,
+        "f1": 0.008604064678831035
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 117.51107157819712,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 10.60554950163484,
+        "rmse": 31.25052782214305,
+        "nrmse": 40.333004856400976,
+        "energy_error": 12.425924454446049
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 3,
+        "fp": 126,
+        "fn": 26,
+        "positive_support": 29,
+        "predicted_positive": 129,
+        "precision": 0.023255813953488372,
+        "recall": 0.10344827586206896,
+        "f1": 0.0379746835443038
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 111.58395636204898,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 10.87004810258161,
+        "rmse": 31.672308602384696,
+        "nrmse": 40.87736962216243,
+        "energy_error": 12.75796796660249
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 4,
+        "fp": 141,
+        "fn": 25,
+        "positive_support": 29,
+        "predicted_positive": 145,
+        "precision": 0.027586206896551724,
+        "recall": 0.13793103448275862,
+        "f1": 0.04597701149425287
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "random_forest",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 125.09350858686423,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 10.638916733177446,
+        "rmse": 31.00247195831813,
+        "nrmse": 40.01285543629358,
+        "energy_error": 12.521001654125332
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 4,
+        "fp": 102,
+        "fn": 25,
+        "positive_support": 29,
+        "predicted_positive": 106,
+        "precision": 0.03773584905660377,
+        "recall": 0.13793103448275862,
+        "f1": 0.05925925925925926
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 42,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 109.60285949707031,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 9.731900544268129,
+        "rmse": 24.690148718790486,
+        "nrmse": 31.865954195968158,
+        "energy_error": 11.357436397180722
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 5,
+        "fp": 48,
+        "fn": 24,
+        "positive_support": 29,
+        "predicted_positive": 53,
+        "precision": 0.09433962264150944,
+        "recall": 0.1724137931034483,
+        "f1": 0.12195121951219512
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 43,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 108.49942016601562,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 9.794922718798944,
+        "rmse": 24.679200546937896,
+        "nrmse": 31.851824109237707,
+        "energy_error": 11.45233804966485
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 4,
+        "fp": 44,
+        "fn": 25,
+        "positive_support": 29,
+        "predicted_positive": 48,
+        "precision": 0.08333333333333333,
+        "recall": 0.13793103448275862,
+        "f1": 0.1038961038961039
+      }
+    },
+    {
+      "fold": 3,
+      "split": "leave_one_house_out",
+      "train_houses": [
+        1,
+        2
+      ],
+      "test_house": 5,
+      "appliance": "toaster",
+      "model": "xgboost",
+      "seed": 44,
+      "source_on_threshold_w_train_metadata_median": 1000.0,
+      "prediction_cutoff_w_fit_on_training_calibration_only": 98.41866302490234,
+      "event_definition": "any observed 6-second sample in the 15-minute bin strictly exceeds the training-house metadata threshold",
+      "n_model_fit": 119022,
+      "n_calibration": 31279,
+      "n_test": 6712,
+      "fit_rows_dropped_missing": 13966,
+      "calibration_rows_dropped_missing": 1969,
+      "test_rows_dropped_missing": 5979,
+      "regression": {
+        "n": 6712,
+        "mae": 9.899144755774246,
+        "rmse": 25.051962071502167,
+        "nrmse": 32.33292293950697,
+        "energy_error": 11.53184747943504
+      },
+      "state": {
+        "n": 6712,
+        "threshold": 0.5,
+        "tp": 5,
+        "fp": 69,
+        "fn": 24,
+        "positive_support": 29,
+        "predicted_positive": 74,
+        "precision": 0.06756756756756757,
+        "recall": 0.1724137931034483,
+        "f1": 0.0970873786407767
+      }
+    }
+  ],
+  "household_cluster_bootstrap": [
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 19.275594401150695,
+      "ci95_low": 12.584867458731196,
+      "ci95_high": 28.259536782453182
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 91.62579966512264,
+      "ci95_low": 66.76868885892051,
+      "ci95_high": 127.33948095753745
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.855868713056524,
+      "ci95_low": 4.506071063295159,
+      "ci95_high": 5.305474140102873
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "precision",
+      "household_count": 0,
+      "mean": null,
+      "ci95_low": null,
+      "ci95_high": null
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "kettle",
+      "model": "always_off",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 23.201546005519727,
+      "ci95_low": 22.119583774159338,
+      "ci95_high": 24.657682812086062
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 78.41109824101913,
+      "ci95_low": 63.603916765021644,
+      "ci95_high": 92.61883791930723
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.327979181245133,
+      "ci95_low": 3.277436521069086,
+      "ci95_high": 5.05399973210637
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 0.5372659314548055,
+      "ci95_low": 0.3416633187166185,
+      "ci95_high": 0.7556827183181806
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.4388699306904181,
+      "ci95_low": 0.26232338745572,
+      "ci95_high": 0.5612717395326091
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.6742920900846597,
+      "ci95_low": 0.5588099843418992,
+      "ci95_high": 0.7615740740740741
+    },
+    {
+      "appliance": "kettle",
+      "model": "random_forest",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.516063357714217,
+      "ci95_low": 0.38114365590138727,
+      "ci95_high": 0.6462421165220901
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 33.956464778768954,
+      "ci95_low": 25.230701341946766,
+      "ci95_high": 41.01096129537833
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 89.89750491885339,
+      "ci95_low": 65.76748624818617,
+      "ci95_high": 124.7368370056031
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.767617817823457,
+      "ci95_low": 4.413973164735463,
+      "ci95_high": 5.225918068970815
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 0.3920084509696866,
+      "ci95_low": 0.35085757534247347,
+      "ci95_high": 0.422472095574179
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.04649967258584307,
+      "ci95_low": 0.03188319427890346,
+      "ci95_high": 0.055865921787709494
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "kettle",
+      "model": "training_mean_power",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.08867449160277964,
+      "ci95_low": 0.06179613052266821,
+      "ci95_high": 0.10582010582010581
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 22.147185296818616,
+      "ci95_low": 20.51305739657351,
+      "ci95_high": 25.04015351976594
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 74.06449383032087,
+      "ci95_low": 57.83986691737348,
+      "ci95_high": 92.22569421241997
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.035577078477123,
+      "ci95_low": 3.263524626124956,
+      "ci95_high": 4.595985385387991
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 0.43706458039474133,
+      "ci95_low": 0.3767762034406504,
+      "ci95_high": 0.5516006236079583
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.49637276841801214,
+      "ci95_low": 0.34299878947207074,
+      "ci95_high": 0.5751250736099126
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.5676536681284147,
+      "ci95_low": 0.42470295661785024,
+      "ci95_high": 0.7097222222222223
+    },
+    {
+      "appliance": "kettle",
+      "model": "xgboost",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.5163410022994693,
+      "ci95_low": 0.42684777615636604,
+      "ci95_high": 0.6352462171554228
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 20.040343253381153,
+      "ci95_low": 6.447551509366938,
+      "ci95_high": 45.23327301028328
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 47.935431517914765,
+      "ci95_low": 39.89320178840281,
+      "ci95_high": 53.778101899244966
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.555788233399512,
+      "ci95_low": 1.1083653145041905,
+      "ci95_high": 6.371658077843392
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "precision",
+      "household_count": 0,
+      "mean": null,
+      "ci95_low": null,
+      "ci95_high": null
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "microwave",
+      "model": "always_off",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 24.99829105673307,
+      "ci95_low": 14.12877497806077,
+      "ci95_high": 39.753445368083675
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 48.6751104769047,
+      "ci95_low": 44.736024547415205,
+      "ci95_high": 54.59254086404249
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.812986419157781,
+      "ci95_low": 1.0323543469569494,
+      "ci95_high": 6.938451671525718
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 0.792780885867726,
+      "ci95_low": 0.6007148820815408,
+      "ci95_high": 1.1122724477967836
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.1370936269107272,
+      "ci95_low": 0.022574088334396936,
+      "ci95_high": 0.2363853981409065
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.1946444838890531,
+      "ci95_low": 0.1467238649711455,
+      "ci95_high": 0.2758620689655173
+    },
+    {
+      "appliance": "microwave",
+      "model": "random_forest",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.12598485800274573,
+      "ci95_low": 0.04168400530090512,
+      "ci95_high": 0.17956862808552607
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 29.330188418958432,
+      "ci95_low": 17.676783016347766,
+      "ci95_high": 37.83773636943774
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 46.16236475258727,
+      "ci95_low": 39.808047372915546,
+      "ci95_high": 56.774133674994225
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.609060486802511,
+      "ci95_low": 0.926417887123168,
+      "ci95_high": 6.726629514008867
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 1.3617301183610637,
+      "ci95_low": 0.7935845457075014,
+      "ci95_high": 2.376871464296761
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.02931347290696933,
+      "ci95_low": 0.004574854077930273,
+      "ci95_high": 0.04613046858435225
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "microwave",
+      "model": "training_mean_power",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.05636581430737086,
+      "ci95_low": 0.009108040201005025,
+      "ci95_high": 0.0881925724747833
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 23.91340177248173,
+      "ci95_low": 13.412310348156995,
+      "ci95_high": 36.73802141911426
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 45.375080502234376,
+      "ci95_low": 40.12531145306445,
+      "ci95_high": 53.933846338160066
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 4.514477571102059,
+      "ci95_low": 0.9299809833773329,
+      "ci95_high": 6.390110761691399
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 0.7869108263937804,
+      "ci95_low": 0.45245344055935005,
+      "ci95_high": 1.2082986180054478
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "precision",
+      "household_count": 3,
+      "mean": 0.12498733147912904,
+      "ci95_low": 0.026504519561877733,
+      "ci95_high": 0.19172831461187523
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "recall",
+      "household_count": 3,
+      "mean": 0.15243340243945833,
+      "ci95_low": 0.07624738266687095,
+      "ci95_high": 0.22413793103448276
+    },
+    {
+      "appliance": "microwave",
+      "model": "xgboost",
+      "metric": "f1",
+      "household_count": 3,
+      "mean": 0.10230242741170549,
+      "ci95_low": 0.04734301893665616,
+      "ci95_high": 0.15408764395119914
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 3.2008119314180323,
+      "ci95_low": 0.644452656748083,
+      "ci95_high": 5.775454143049418
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 24.379166117825026,
+      "ci95_low": 6.910547931414693,
+      "ci95_high": 55.18031606396283
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 10.574479883741157,
+      "ci95_low": 6.7431464441392395,
+      "ci95_high": 14.257165822854935
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "precision",
+      "household_count": 0,
+      "mean": null,
+      "ci95_low": null,
+      "ci95_high": null
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "recall",
+      "household_count": 2,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "toaster",
+      "model": "always_off",
+      "metric": "f1",
+      "household_count": 2,
+      "mean": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 9.080953999429711,
+      "ci95_low": 7.501617216908882,
+      "ci95_high": 10.704838112464634
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 38.83294089836675,
+      "ci95_low": 30.730645672627915,
+      "ci95_high": 54.45974089485704
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 31.582570336094108,
+      "ci95_low": 6.655090698252276,
+      "ci95_high": 47.684877005077716
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 7.874867716855292,
+      "ci95_low": 0.8581626629121195,
+      "ci95_high": 12.568298025057956
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "precision",
+      "household_count": 2,
+      "mean": 0.019012561064957967,
+      "ci95_low": 0.008499165494367978,
+      "ci95_high": 0.029525956635547957
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "recall",
+      "household_count": 2,
+      "mean": 0.14655172413793102,
+      "ci95_low": 0.1264367816091954,
+      "ci95_high": 0.16666666666666666
+    },
+    {
+      "appliance": "toaster",
+      "model": "random_forest",
+      "metric": "f1",
+      "household_count": 2,
+      "mean": 0.03192397118312898,
+      "ci95_low": 0.016110957600319303,
+      "ci95_high": 0.04773698476593865
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 8.467503012977005,
+      "ci95_low": 8.116164720809959,
+      "ci95_high": 8.840819667601165
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 26.14152127515251,
+      "ci95_low": 10.142584285939497,
+      "ci95_high": 55.075672719314944
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 13.171054805584923,
+      "ci95_low": 6.7303588153669205,
+      "ci95_high": 17.044513300570724
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 7.2890310409776715,
+      "ci95_low": 0.9097833898679001,
+      "ci95_high": 11.563234134425857
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "precision",
+      "household_count": 2,
+      "mean": 0.002754604662935462,
+      "ci95_low": 0.0011885895404120444,
+      "ci95_high": 0.00432061978545888
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "recall",
+      "household_count": 2,
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    {
+      "appliance": "toaster",
+      "model": "training_mean_power",
+      "metric": "f1",
+      "household_count": 2,
+      "mean": 0.005489210811912549,
+      "ci95_low": 0.002374356944994064,
+      "ci95_high": 0.008604064678831035
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "mae",
+      "household_count": 3,
+      "mean": 8.576957374990691,
+      "ci95_low": 7.010598947334281,
+      "ci95_high": 9.808656006280438
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "rmse",
+      "household_count": 3,
+      "mean": 35.078246240456494,
+      "ci95_low": 24.80710377907685,
+      "ci95_high": 54.564136358646614
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "nrmse",
+      "household_count": 3,
+      "mean": 26.27241735875293,
+      "ci95_low": 6.667848035481387,
+      "ci95_high": 40.13250362587312
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "energy_error",
+      "household_count": 3,
+      "mean": 7.268668591482386,
+      "ci95_low": 0.8788869184890141,
+      "ci95_high": 11.447207308760204
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "precision",
+      "household_count": 2,
+      "mean": 0.04386538100094312,
+      "ci95_low": 0.005983920821082786,
+      "ci95_high": 0.08174684118080346
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "recall",
+      "household_count": 2,
+      "mean": 0.14990421455938696,
+      "ci95_low": 0.13888888888888887,
+      "ci95_high": 0.16091954022988506
+    },
+    {
+      "appliance": "toaster",
+      "model": "xgboost",
+      "metric": "f1",
+      "household_count": 2,
+      "mean": 0.05954250987099061,
+      "ci95_low": 0.011440119058955997,
+      "ci95_high": 0.10764490068302524
+    }
+  ],
+  "predictions_path": "results\\experiments\\phase4_15min_baselines\\predictions.csv.gz",
+  "model_results_are_actual_predictions": true
+}

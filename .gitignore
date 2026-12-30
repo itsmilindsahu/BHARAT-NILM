@@ -1,0 +1,10 @@
+# Local Python environments and bytecode
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+
+# Large local research data; keep outside version control.
+ukdale.zip
+data/raw/
+data/processed/

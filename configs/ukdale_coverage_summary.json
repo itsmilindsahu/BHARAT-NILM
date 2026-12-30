@@ -1,0 +1,4 @@
+{
+  "input_manifest": "results/data/ukdale_15min_common_appliances/manifest.json",
+  "output_path": "results/data/ukdale_15min_common_appliances/coverage_summary.json"
+}

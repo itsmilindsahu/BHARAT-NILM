@@ -1,0 +1,34 @@
+{
+  "run_name": "phase2_paper_method_proxy",
+  "command": "python -m nilm_paper.train",
+  "python": "3.12.10",
+  "archive_only": true,
+  "environment_manifest": "legacy/backend/requirements.txt",
+  "dataset": "legacy/backend/data/uk_dale.csv",
+  "output_dir": "legacy/backend/artifacts/models/paper_v2",
+  "random_seed": 42,
+  "sampling": {
+    "frequency": "15min",
+    "aggregation": "mean",
+    "drop_incomplete_edge_bins": true
+  },
+  "split": {
+    "type": "chronological",
+    "train_fraction": 0.8,
+    "train_rows": 426,
+    "test_rows": 107
+  },
+  "models": {
+    "rf": {"n_estimators": 200, "features": ["aggregate", "delta", "delta2", "roll_mean_1h", "roll_mean_3h", "roll_std_1h"]},
+    "xgboost": {"n_estimators": 500, "max_depth": 6, "learning_rate": 0.05, "target": "current dominant-channel power in W"},
+    "logreg_anomaly": {"features": ["household-hour-weekday stratum z-score"], "alert_rule": "z > 2.0"},
+    "hmm": {"states": 3, "fit_data": "training segment only"},
+    "lstm": {"layers": 2, "hidden_size": 64, "dropout": 0.2, "history_steps": 24, "forecast_horizon_steps": 24, "epochs": 30, "scaler_fit": "training segment only"}
+  },
+  "metrics": {
+    "classification": ["accuracy", "per-class precision", "per-class recall", "per-class F1"],
+    "regression": ["RMSE", "MAE", "NRMSE = RMSE / mean(y_true)", "energy_error = abs(sum(y_pred)-sum(y_true))/abs(sum(y_true))"],
+    "hmm_accuracy": "unavailable without regime ground truth"
+  },
+  "data_scope_note": "Archived five-label synthetic proxy only. It is not the paper's 12-class Markov household benchmark and is not evidence for the research question. Do not use as a real-data experiment."
+}

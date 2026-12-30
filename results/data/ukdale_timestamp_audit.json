@@ -1,0 +1,53 @@
+{
+  "archive_path": "ukdale.zip",
+  "config": "configs\\ukdale_timestamp_audit.json",
+  "output_path": "results\\data\\ukdale_timestamp_audit.json",
+  "audit_scope": "1-second mains timestamps for houses configured with mains.dat",
+  "data_values_read": false,
+  "cleaning_applied": false,
+  "streams": [
+    {
+      "member": "house_1/mains.dat",
+      "rows": 128238700,
+      "equal_timestamp_pairs": 1326,
+      "backward_timestamp_pairs": 1,
+      "minimum_nonpositive_delta_seconds": -77515.5,
+      "largest_backward_step": {
+        "row_before_zero_based": 1961476,
+        "previous_unix_seconds": 1365682307.0,
+        "current_unix_seconds": 1365604791.5,
+        "delta_seconds": -77515.5
+      },
+      "first_unix_seconds": 1363547563.1,
+      "last_unix_seconds": 1493228158.5,
+      "strictly_increasing": false
+    },
+    {
+      "member": "house_2/mains.dat",
+      "rows": 12166699,
+      "equal_timestamp_pairs": 0,
+      "backward_timestamp_pairs": 1,
+      "minimum_nonpositive_delta_seconds": -1.7000000476837158,
+      "largest_backward_step": {
+        "row_before_zero_based": 9523737,
+        "previous_unix_seconds": 1375772055.7,
+        "current_unix_seconds": 1375772054.0,
+        "delta_seconds": -1.7000000476837158
+      },
+      "first_unix_seconds": 1366145116.3,
+      "last_unix_seconds": 1381382160.5,
+      "strictly_increasing": false
+    },
+    {
+      "member": "house_5/mains.dat",
+      "rows": 11405812,
+      "equal_timestamp_pairs": 0,
+      "backward_timestamp_pairs": 0,
+      "minimum_nonpositive_delta_seconds": null,
+      "largest_backward_step": null,
+      "first_unix_seconds": 1404059023.2,
+      "last_unix_seconds": 1415910925.1,
+      "strictly_increasing": true
+    }
+  ]
+}

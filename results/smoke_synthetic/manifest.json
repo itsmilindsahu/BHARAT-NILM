@@ -1,0 +1,25 @@
+{
+  "dataset_kind": "synthetic_smoke_only",
+  "research_evidence": false,
+  "input_csv": "legacy\\backend\\data\\uk_dale.csv",
+  "input_sha256": "f77cd239655142af19dc9a613b9c3862b5a46ca2483f9ff652c3c4de5bb2e364",
+  "output_csv": "results\\smoke_synthetic\\aggregate_15min.csv",
+  "appliance_power_columns": [
+    "ch_geyser",
+    "ch_ac",
+    "ch_washing_machine",
+    "ch_tv",
+    "ch_fridge"
+  ],
+  "legacy_label_and_anomaly_columns_used": false,
+  "config": "configs\\synthetic_data_smoke.json",
+  "seed": null,
+  "source_rows": 8000,
+  "expected_rows_per_window": 15,
+  "complete_windows": 533,
+  "dropped_incomplete_windows": 1,
+  "source_frequency": "1min",
+  "target_frequency": "15min",
+  "aggregation": "mean",
+  "window_convention": "left-closed, right-labelled"
+}

@@ -1,0 +1,599 @@
+{
+  "dataset": "UK-DALE-2017 disaggregated archive",
+  "archive_name": "ukdale.zip",
+  "archive_bytes": 3585155959,
+  "archive_members": 196,
+  "uncompressed_member_bytes": 16005181386,
+  "house_count": 5,
+  "houses": {
+    "house_1": {
+      "archive_members": 104,
+      "channel_files": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "labels": [
+        {
+          "channel": 1,
+          "label": "aggregate"
+        },
+        {
+          "channel": 2,
+          "label": "boiler"
+        },
+        {
+          "channel": 3,
+          "label": "solar_thermal_pump"
+        },
+        {
+          "channel": 4,
+          "label": "laptop"
+        },
+        {
+          "channel": 5,
+          "label": "washing_machine"
+        },
+        {
+          "channel": 6,
+          "label": "dishwasher"
+        },
+        {
+          "channel": 7,
+          "label": "tv"
+        },
+        {
+          "channel": 8,
+          "label": "kitchen_lights"
+        },
+        {
+          "channel": 9,
+          "label": "htpc"
+        },
+        {
+          "channel": 10,
+          "label": "kettle"
+        },
+        {
+          "channel": 11,
+          "label": "toaster"
+        },
+        {
+          "channel": 12,
+          "label": "fridge"
+        },
+        {
+          "channel": 13,
+          "label": "microwave"
+        },
+        {
+          "channel": 14,
+          "label": "lcd_office"
+        },
+        {
+          "channel": 15,
+          "label": "hifi_office"
+        },
+        {
+          "channel": 16,
+          "label": "breadmaker"
+        },
+        {
+          "channel": 17,
+          "label": "amp_livingroom"
+        },
+        {
+          "channel": 18,
+          "label": "adsl_router"
+        },
+        {
+          "channel": 19,
+          "label": "livingroom_s_lamp"
+        },
+        {
+          "channel": 20,
+          "label": "soldering_iron"
+        },
+        {
+          "channel": 21,
+          "label": "gigE_&_USBhub"
+        },
+        {
+          "channel": 22,
+          "label": "hoover"
+        },
+        {
+          "channel": 23,
+          "label": "kitchen_dt_lamp"
+        },
+        {
+          "channel": 24,
+          "label": "bedroom_ds_lamp"
+        },
+        {
+          "channel": 25,
+          "label": "lighting_circuit"
+        },
+        {
+          "channel": 26,
+          "label": "livingroom_s_lamp2"
+        },
+        {
+          "channel": 27,
+          "label": "iPad_charger"
+        },
+        {
+          "channel": 28,
+          "label": "subwoofer_livingroom"
+        },
+        {
+          "channel": 29,
+          "label": "livingroom_lamp_tv"
+        },
+        {
+          "channel": 30,
+          "label": "DAB_radio_livingroom"
+        },
+        {
+          "channel": 31,
+          "label": "kitchen_lamp2"
+        },
+        {
+          "channel": 32,
+          "label": "kitchen_phone&stereo"
+        },
+        {
+          "channel": 33,
+          "label": "utilityrm_lamp"
+        },
+        {
+          "channel": 34,
+          "label": "samsung_charger"
+        },
+        {
+          "channel": 35,
+          "label": "bedroom_d_lamp"
+        },
+        {
+          "channel": 36,
+          "label": "coffee_machine"
+        },
+        {
+          "channel": 37,
+          "label": "kitchen_radio"
+        },
+        {
+          "channel": 38,
+          "label": "bedroom_chargers"
+        },
+        {
+          "channel": 39,
+          "label": "hair_dryer"
+        },
+        {
+          "channel": 40,
+          "label": "straighteners"
+        },
+        {
+          "channel": 41,
+          "label": "iron"
+        },
+        {
+          "channel": 42,
+          "label": "gas_oven"
+        },
+        {
+          "channel": 43,
+          "label": "data_logger_pc"
+        },
+        {
+          "channel": 44,
+          "label": "childs_table_lamp"
+        },
+        {
+          "channel": 45,
+          "label": "childs_ds_lamp"
+        },
+        {
+          "channel": 46,
+          "label": "baby_monitor_tx"
+        },
+        {
+          "channel": 47,
+          "label": "battery_charger"
+        },
+        {
+          "channel": 48,
+          "label": "office_lamp1"
+        },
+        {
+          "channel": 49,
+          "label": "office_lamp2"
+        },
+        {
+          "channel": 50,
+          "label": "office_lamp3"
+        },
+        {
+          "channel": 51,
+          "label": "office_pc"
+        },
+        {
+          "channel": 52,
+          "label": "office_fan"
+        },
+        {
+          "channel": 53,
+          "label": "LED_printer"
+        }
+      ],
+      "has_one_second_mains_dat": true,
+      "mains_dat_bytes": 4359304101
+    },
+    "house_2": {
+      "archive_members": 32,
+      "channel_files": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "labels": [
+        {
+          "channel": 1,
+          "label": "aggregate"
+        },
+        {
+          "channel": 2,
+          "label": "laptop"
+        },
+        {
+          "channel": 3,
+          "label": "monitor"
+        },
+        {
+          "channel": 4,
+          "label": "speakers"
+        },
+        {
+          "channel": 5,
+          "label": "server"
+        },
+        {
+          "channel": 6,
+          "label": "router"
+        },
+        {
+          "channel": 7,
+          "label": "server_hdd"
+        },
+        {
+          "channel": 8,
+          "label": "kettle"
+        },
+        {
+          "channel": 9,
+          "label": "rice_cooker"
+        },
+        {
+          "channel": 10,
+          "label": "running_machine"
+        },
+        {
+          "channel": 11,
+          "label": "laptop2"
+        },
+        {
+          "channel": 12,
+          "label": "washing_machine"
+        },
+        {
+          "channel": 13,
+          "label": "dish_washer"
+        },
+        {
+          "channel": 14,
+          "label": "fridge"
+        },
+        {
+          "channel": 15,
+          "label": "microwave"
+        },
+        {
+          "channel": 16,
+          "label": "toaster"
+        },
+        {
+          "channel": 17,
+          "label": "playstation"
+        },
+        {
+          "channel": 18,
+          "label": "modem"
+        },
+        {
+          "channel": 19,
+          "label": "cooker"
+        }
+      ],
+      "has_one_second_mains_dat": true,
+      "mains_dat_bytes": 414156512
+    },
+    "house_3": {
+      "archive_members": 6,
+      "channel_files": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "labels": [
+        {
+          "channel": 1,
+          "label": "aggregate"
+        },
+        {
+          "channel": 2,
+          "label": "kettle"
+        },
+        {
+          "channel": 3,
+          "label": "electric_heater"
+        },
+        {
+          "channel": 4,
+          "label": "laptop"
+        },
+        {
+          "channel": 5,
+          "label": "projector"
+        }
+      ],
+      "has_one_second_mains_dat": false,
+      "mains_dat_bytes": null
+    },
+    "house_4": {
+      "archive_members": 7,
+      "channel_files": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "labels": [
+        {
+          "channel": 1,
+          "label": "aggregate"
+        },
+        {
+          "channel": 2,
+          "label": "tv_dvd_digibox_lamp"
+        },
+        {
+          "channel": 3,
+          "label": "kettle_radio"
+        },
+        {
+          "channel": 4,
+          "label": "gas_boiler"
+        },
+        {
+          "channel": 5,
+          "label": "freezer"
+        },
+        {
+          "channel": 6,
+          "label": "washing_machine_microwave_breadmaker"
+        }
+      ],
+      "has_one_second_mains_dat": false,
+      "mains_dat_bytes": null
+    },
+    "house_5": {
+      "archive_members": 39,
+      "channel_files": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "labels": [
+        {
+          "channel": 1,
+          "label": "aggregate"
+        },
+        {
+          "channel": 2,
+          "label": "stereo_speakers_bedroom"
+        },
+        {
+          "channel": 3,
+          "label": "i7_desktop"
+        },
+        {
+          "channel": 4,
+          "label": "hairdryer"
+        },
+        {
+          "channel": 5,
+          "label": "primary_tv"
+        },
+        {
+          "channel": 6,
+          "label": "24_inch_lcd_bedroom"
+        },
+        {
+          "channel": 7,
+          "label": "treadmill"
+        },
+        {
+          "channel": 8,
+          "label": "network_attached_storage"
+        },
+        {
+          "channel": 9,
+          "label": "core2_server"
+        },
+        {
+          "channel": 10,
+          "label": "24_inch_lcd"
+        },
+        {
+          "channel": 11,
+          "label": "PS4"
+        },
+        {
+          "channel": 12,
+          "label": "steam_iron"
+        },
+        {
+          "channel": 13,
+          "label": "nespresso_pixie"
+        },
+        {
+          "channel": 14,
+          "label": "atom_pc"
+        },
+        {
+          "channel": 15,
+          "label": "toaster"
+        },
+        {
+          "channel": 16,
+          "label": "home_theatre_amp"
+        },
+        {
+          "channel": 17,
+          "label": "sky_hd_box"
+        },
+        {
+          "channel": 18,
+          "label": "kettle"
+        },
+        {
+          "channel": 19,
+          "label": "fridge_freezer"
+        },
+        {
+          "channel": 20,
+          "label": "oven"
+        },
+        {
+          "channel": 21,
+          "label": "electric_hob"
+        },
+        {
+          "channel": 22,
+          "label": "dishwasher"
+        },
+        {
+          "channel": 23,
+          "label": "microwave"
+        },
+        {
+          "channel": 24,
+          "label": "washer_dryer"
+        },
+        {
+          "channel": 25,
+          "label": "vacuum_cleaner"
+        }
+      ],
+      "has_one_second_mains_dat": true,
+      "mains_dat_bytes": 390128834
+    }
+  },
+  "data_read": false,
+  "extracted": false,
+  "research_metrics": false,
+  "config": "configs\\ukdale_archive_inventory.json"
+}

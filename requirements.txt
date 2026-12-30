@@ -1,0 +1,11 @@
+# Research environment baseline; Python 3.12.
+# Data-specific packages and locks will be added only after dataset formats/paths are confirmed.
+numpy==2.2.6
+scipy==1.15.2
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==2.1.4
+torch==2.6.0
+joblib==1.4.2
+h5py==3.13.0
+pytest==8.3.5

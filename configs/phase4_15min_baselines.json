@@ -1,0 +1,28 @@
+{
+  "dataset_manifest": "results/data/ukdale_15min_common_appliances_with_max/manifest.json",
+  "threshold_metadata": "configs/ukdale_appliance_metadata.json",
+  "split": "leave_one_house_out",
+  "appliances": ["kettle", "microwave", "toaster"],
+  "seed_values": [42, 43, 44],
+  "threshold_fit": "median of non-null metadata thresholds in training houses only",
+  "state_label": "event on when any observed 6-second appliance reading in the 15-minute bin is strictly greater than the median author threshold from training houses",
+  "calibration": {
+    "model_fit_fraction_per_training_house": 0.8,
+    "prediction_cutoff": "maximize F1 on the final chronological 20 percent of each training house; ties choose the highest power cutoff",
+    "test_house_used_for_calibration": false
+  },
+  "known_anomaly_policy": "exclude the author-noted house 1 kettle/toaster swap interval from both training and test rows",
+  "missing_policy": "per appliance, use rows with observed aggregate and target; do not impute; save dropped row counts",
+  "models": {
+    "always_off": {},
+    "training_mean_power": {},
+    "random_forest": {"n_estimators": 50, "min_samples_leaf": 2, "n_jobs": -1},
+    "xgboost": {"n_estimators": 100, "max_depth": 3, "learning_rate": 0.05, "subsample": 0.8, "colsample_bytree": 0.8, "n_jobs": 1}
+  },
+  "nrmse_definition": "RMSE / mean(y_true); null when mean(y_true) <= 0",
+  "power_target": "mean observed appliance power per 15-minute bin",
+  "event_truth_target": "maximum observed timestamp-level appliance power within each 15-minute bin",
+  "energy_error_definition": "abs(sum(y_pred)-sum(y_true))/abs(sum(y_true)); null when sum(y_true) is zero",
+  "cluster_bootstrap": {"replicates": 2000, "seed": 2026, "unit": "held-out household"},
+  "output_dir": "results/experiments/phase4_15min_baselines"
+}

@@ -1,0 +1,16 @@
+{
+  "archive_path": "ukdale.zip",
+  "dataset": "UK-DALE 2017 disaggregated appliance/whole-home data",
+  "dataset_doi": "10.5286/ukerc.edc.000004",
+  "license": "CC BY 4.0",
+  "houses": [1, 2, 5],
+  "appliance_labels": ["kettle", "microwave", "toaster"],
+  "purpose": "15-minute mean and within-bin maximum target preparation for unseen-house baseline evaluation",
+  "target_frequency": "15min",
+  "chunk_rows": 1000000,
+  "max_reorder_seconds": 172800,
+  "timestamp_policy": "sort by timestamp; average exact duplicate timestamps before 15-minute aggregation; store mean and max of timestamp-level means",
+  "missing_data_policy": "retain missing values and raw/unique per-channel sample counts; no imputation or coverage cutoff",
+  "output_dir": "results/data/ukdale_15min_common_appliances",
+  "seed": null
+}

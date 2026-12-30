@@ -1,0 +1,284 @@
+{
+  "dataset": "UK-DALE 2017 disaggregated appliance/whole-home data",
+  "dataset_doi": "10.5286/ukerc.edc.000004",
+  "license": "CC BY 4.0",
+  "purpose": "15-minute mean power and within-bin maximum staging for event evaluation",
+  "archive_path": "ukdale.zip",
+  "archive_bytes": 3585155959,
+  "config": "configs\\ukdale_add_interval_maxima.json",
+  "seed": null,
+  "research_metrics": false,
+  "on_off_thresholds_applied": false,
+  "houses": [
+    {
+      "house": 1,
+      "target_frequency": "15min",
+      "aggregation": "arithmetic mean of observed values per left-closed, right-labelled interval",
+      "timezone": "UTC",
+      "timestamp_policy": "sort with a 48-hour reorder buffer; average exact duplicate timestamps",
+      "channel_unit_policy": "preserve per-channel values without assigning W or VA; use metadata to select active-power channels",
+      "missing_data_policy": "retain missing values and raw/unique per-channel sample counts; no imputation or coverage cutoff",
+      "on_off_thresholds_applied": false,
+      "mains": {
+        "member": "house_1/mains.dat",
+        "source_rows": 128238700,
+        "observed_15min_bins": 142421,
+        "first_timestamp_utc": "2013-03-17T19:12:43.099999905+00:00",
+        "last_timestamp_utc": "2017-04-26T17:35:58.500000+00:00",
+        "nominal_expected_samples_per_bin": 900,
+        "max_backward_step_seconds": 77515.5,
+        "reorder_bound_seconds": 172800.0,
+        "duplicate_rows_averaged": 1329
+      },
+      "appliance_channels": [
+        {
+          "member": "house_1/channel_10.dat",
+          "source_rows": 18881051,
+          "observed_15min_bins": 149164,
+          "first_timestamp_utc": "2012-11-09T22:28:18+00:00",
+          "last_timestamp_utc": "2017-04-26T17:32:46+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "kettle"
+        },
+        {
+          "member": "house_1/channel_11.dat",
+          "source_rows": 19404267,
+          "observed_15min_bins": 148963,
+          "first_timestamp_utc": "2012-12-14T22:21:32+00:00",
+          "last_timestamp_utc": "2017-04-26T17:32:46+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "toaster"
+        },
+        {
+          "member": "house_1/channel_13.dat",
+          "source_rows": 19406625,
+          "observed_15min_bins": 149805,
+          "first_timestamp_utc": "2012-12-14T22:21:33+00:00",
+          "last_timestamp_utc": "2017-04-26T17:33:03+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "microwave"
+        }
+      ],
+      "selected_appliance_labels": [
+        "kettle",
+        "microwave",
+        "toaster"
+      ],
+      "output_rows": 151290,
+      "output_csv": "results\\data\\ukdale_15min_common_appliances_with_max\\house_1_15min.csv",
+      "maxima_source": "full selected channel stream; max after timestamp duplicate averaging",
+      "maxima_channels": [
+        {
+          "member": "house_1/channel_10.dat",
+          "label": "kettle",
+          "source_rows": 18881051,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_1/channel_11.dat",
+          "label": "toaster",
+          "source_rows": 19404267,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_1/channel_13.dat",
+          "label": "microwave",
+          "source_rows": 19406625,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        }
+      ]
+    },
+    {
+      "house": 2,
+      "target_frequency": "15min",
+      "aggregation": "arithmetic mean of observed values per left-closed, right-labelled interval",
+      "timezone": "UTC",
+      "timestamp_policy": "sort with a 48-hour reorder buffer; average exact duplicate timestamps",
+      "channel_unit_policy": "preserve per-channel values without assigning W or VA; use metadata to select active-power channels",
+      "missing_data_policy": "retain missing values and raw/unique per-channel sample counts; no imputation or coverage cutoff",
+      "on_off_thresholds_applied": false,
+      "mains": {
+        "member": "house_2/mains.dat",
+        "source_rows": 12166699,
+        "observed_15min_bins": 13518,
+        "first_timestamp_utc": "2013-04-16T20:45:16.299999952+00:00",
+        "last_timestamp_utc": "2013-10-10T05:16:00.500000+00:00",
+        "nominal_expected_samples_per_bin": 900,
+        "max_backward_step_seconds": 1.7000000476837158,
+        "reorder_bound_seconds": 172800.0,
+        "duplicate_rows_averaged": 0
+      },
+      "appliance_channels": [
+        {
+          "member": "house_2/channel_8.dat",
+          "source_rows": 2094523,
+          "observed_15min_bins": 14316,
+          "first_timestamp_utc": "2013-02-17T16:00:22+00:00",
+          "last_timestamp_utc": "2013-10-10T05:15:56+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "kettle"
+        },
+        {
+          "member": "house_2/channel_15.dat",
+          "source_rows": 1685519,
+          "observed_15min_bins": 11525,
+          "first_timestamp_utc": "2013-05-20T21:28:39+00:00",
+          "last_timestamp_utc": "2013-10-10T05:15:26+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "microwave"
+        },
+        {
+          "member": "house_2/channel_16.dat",
+          "source_rows": 1685322,
+          "observed_15min_bins": 11523,
+          "first_timestamp_utc": "2013-05-20T21:28:39+00:00",
+          "last_timestamp_utc": "2013-10-10T05:15:26+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "toaster"
+        }
+      ],
+      "selected_appliance_labels": [
+        "kettle",
+        "microwave",
+        "toaster"
+      ],
+      "output_rows": 14946,
+      "output_csv": "results\\data\\ukdale_15min_common_appliances_with_max\\house_2_15min.csv",
+      "maxima_source": "full selected channel stream; max after timestamp duplicate averaging",
+      "maxima_channels": [
+        {
+          "member": "house_2/channel_8.dat",
+          "label": "kettle",
+          "source_rows": 2094523,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_2/channel_15.dat",
+          "label": "microwave",
+          "source_rows": 1685519,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_2/channel_16.dat",
+          "label": "toaster",
+          "source_rows": 1685322,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        }
+      ]
+    },
+    {
+      "house": 5,
+      "target_frequency": "15min",
+      "aggregation": "arithmetic mean of observed values per left-closed, right-labelled interval",
+      "timezone": "UTC",
+      "timestamp_policy": "sort with a 48-hour reorder buffer; average exact duplicate timestamps",
+      "channel_unit_policy": "preserve per-channel values without assigning W or VA; use metadata to select active-power channels",
+      "missing_data_policy": "retain missing values and raw/unique per-channel sample counts; no imputation or coverage cutoff",
+      "on_off_thresholds_applied": false,
+      "mains": {
+        "member": "house_5/mains.dat",
+        "source_rows": 11405812,
+        "observed_15min_bins": 12689,
+        "first_timestamp_utc": "2014-06-29T16:23:43.200000048+00:00",
+        "last_timestamp_utc": "2014-11-13T20:35:25.099999905+00:00",
+        "nominal_expected_samples_per_bin": 900,
+        "max_backward_step_seconds": 0.0,
+        "reorder_bound_seconds": 172800.0,
+        "duplicate_rows_averaged": 0
+      },
+      "appliance_channels": [
+        {
+          "member": "house_5/channel_15.dat",
+          "source_rows": 985856,
+          "observed_15min_bins": 6712,
+          "first_timestamp_utc": "2014-06-29T16:23:51+00:00",
+          "last_timestamp_utc": "2014-09-07T14:02:33+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "toaster"
+        },
+        {
+          "member": "house_5/channel_18.dat",
+          "source_rows": 985855,
+          "observed_15min_bins": 6712,
+          "first_timestamp_utc": "2014-06-29T16:23:51+00:00",
+          "last_timestamp_utc": "2014-09-07T14:02:21+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "kettle"
+        },
+        {
+          "member": "house_5/channel_23.dat",
+          "source_rows": 1859545,
+          "observed_15min_bins": 12680,
+          "first_timestamp_utc": "2014-06-29T16:23:56+00:00",
+          "last_timestamp_utc": "2014-11-13T17:55:14+00:00",
+          "nominal_expected_samples_per_bin": 150,
+          "max_backward_step_seconds": 0.0,
+          "reorder_bound_seconds": 172800.0,
+          "duplicate_rows_averaged": 0,
+          "label": "microwave"
+        }
+      ],
+      "selected_appliance_labels": [
+        "kettle",
+        "microwave",
+        "toaster"
+      ],
+      "output_rows": 12691,
+      "output_csv": "results\\data\\ukdale_15min_common_appliances_with_max\\house_5_15min.csv",
+      "maxima_source": "full selected channel stream; max after timestamp duplicate averaging",
+      "maxima_channels": [
+        {
+          "member": "house_5/channel_15.dat",
+          "label": "toaster",
+          "source_rows": 985856,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_5/channel_18.dat",
+          "label": "kettle",
+          "source_rows": 985855,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        },
+        {
+          "member": "house_5/channel_23.dat",
+          "label": "microwave",
+          "source_rows": 1859545,
+          "max_backward_step_seconds": 0.0,
+          "duplicate_rows_averaged": 0
+        }
+      ]
+    }
+  ]
+}

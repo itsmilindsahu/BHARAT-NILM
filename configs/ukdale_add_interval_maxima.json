@@ -1,0 +1,8 @@
+{
+  "archive_path": "ukdale.zip",
+  "source_manifest": "results/data/ukdale_15min_common_appliances/manifest.json",
+  "output_dir": "results/data/ukdale_15min_common_appliances_with_max",
+  "chunk_rows": 1000000,
+  "max_reorder_seconds": 172800,
+  "max_definition": "maximum of timestamp-level mean power values among observations in each left-closed, right-labelled 15-minute interval"
+}

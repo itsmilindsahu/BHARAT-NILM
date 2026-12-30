@@ -1,0 +1,9 @@
+{
+  "dataset_kind": "synthetic_smoke_only",
+  "input_csv": "legacy/backend/data/uk_dale.csv",
+  "source_frequency": "1min",
+  "target_frequency": "15min",
+  "output_dir": "results/smoke_synthetic",
+  "seed": null,
+  "notes": "Existing generated proxy CSV, not the UK-DALE benchmark. Deterministic resampling only; no model fitting or research metrics."
+}

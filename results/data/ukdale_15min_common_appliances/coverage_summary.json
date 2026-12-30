@@ -1,0 +1,172 @@
+{
+  "input_manifest": "results\\data\\ukdale_15min_common_appliances\\manifest.json",
+  "output_path": "results/data/ukdale_15min_common_appliances/coverage_summary.json",
+  "summary_method": "raw and unique timestamp counts divided by nominal 900 (1-second mains) or 150 (6-second channels); no threshold",
+  "houses": [
+    {
+      "house": 1,
+      "csv": "results\\data\\ukdale_15min_common_appliances\\house_1_15min.csv",
+      "union_table_rows": 151290,
+      "channels": {
+        "aggregate_active_w": {
+          "nominal_expected_samples_per_bin": 900,
+          "bins_in_union_table": 151290,
+          "bins_with_no_observations": 8869,
+          "bins_with_any_observations": 142421,
+          "bins_at_or_above_nominal_count": 139441,
+          "mean_observed_count": 847.6262211646507,
+          "median_observed_count": 901.0,
+          "mean_nominal_coverage_ratio": 0.9418069124051675,
+          "median_nominal_coverage_ratio": 1.001111111111111,
+          "maximum_nominal_coverage_ratio": 1.02
+        },
+        "kettle": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 151290,
+          "bins_with_no_observations": 2126,
+          "bins_with_any_observations": 149164,
+          "bins_at_or_above_nominal_count": 4,
+          "mean_observed_count": 124.80038997950955,
+          "median_observed_count": 128.0,
+          "mean_nominal_coverage_ratio": 0.8320025998633972,
+          "median_nominal_coverage_ratio": 0.8533333333333334,
+          "maximum_nominal_coverage_ratio": 1.0
+        },
+        "toaster": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 151290,
+          "bins_with_no_observations": 2327,
+          "bins_with_any_observations": 148963,
+          "bins_at_or_above_nominal_count": 2,
+          "mean_observed_count": 128.2587547094983,
+          "median_observed_count": 129.0,
+          "mean_nominal_coverage_ratio": 0.8550583647299888,
+          "median_nominal_coverage_ratio": 0.86,
+          "maximum_nominal_coverage_ratio": 1.0
+        },
+        "microwave": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 151290,
+          "bins_with_no_observations": 1485,
+          "bins_with_any_observations": 149805,
+          "bins_at_or_above_nominal_count": 4,
+          "mean_observed_count": 128.27434067023597,
+          "median_observed_count": 128.0,
+          "mean_nominal_coverage_ratio": 0.8551622711349064,
+          "median_nominal_coverage_ratio": 0.8533333333333334,
+          "maximum_nominal_coverage_ratio": 1.0
+        }
+      }
+    },
+    {
+      "house": 2,
+      "csv": "results\\data\\ukdale_15min_common_appliances\\house_2_15min.csv",
+      "union_table_rows": 14946,
+      "channels": {
+        "aggregate_active_w": {
+          "nominal_expected_samples_per_bin": 900,
+          "bins_in_union_table": 14946,
+          "bins_with_no_observations": 1428,
+          "bins_with_any_observations": 13518,
+          "bins_at_or_above_nominal_count": 13379,
+          "mean_observed_count": 814.0438244346313,
+          "median_observed_count": 900.0,
+          "mean_nominal_coverage_ratio": 0.9044931382607015,
+          "median_nominal_coverage_ratio": 1.0,
+          "maximum_nominal_coverage_ratio": 1.001111111111111
+        },
+        "kettle": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 14946,
+          "bins_with_no_observations": 630,
+          "bins_with_any_observations": 14316,
+          "bins_at_or_above_nominal_count": 146,
+          "mean_observed_count": 140.13936839288104,
+          "median_observed_count": 146.0,
+          "mean_nominal_coverage_ratio": 0.9342624559525402,
+          "median_nominal_coverage_ratio": 0.9733333333333334,
+          "maximum_nominal_coverage_ratio": 1.0066666666666666
+        },
+        "microwave": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 14946,
+          "bins_with_no_observations": 3421,
+          "bins_with_any_observations": 11525,
+          "bins_at_or_above_nominal_count": 105,
+          "mean_observed_count": 112.77391944332932,
+          "median_observed_count": 146.0,
+          "mean_nominal_coverage_ratio": 0.7518261296221954,
+          "median_nominal_coverage_ratio": 0.9733333333333334,
+          "maximum_nominal_coverage_ratio": 1.0
+        },
+        "toaster": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 14946,
+          "bins_with_no_observations": 3423,
+          "bins_with_any_observations": 11523,
+          "bins_at_or_above_nominal_count": 104,
+          "mean_observed_count": 112.76073865917303,
+          "median_observed_count": 146.0,
+          "mean_nominal_coverage_ratio": 0.7517382577278202,
+          "median_nominal_coverage_ratio": 0.9733333333333334,
+          "maximum_nominal_coverage_ratio": 1.0
+        }
+      }
+    },
+    {
+      "house": 5,
+      "csv": "results\\data\\ukdale_15min_common_appliances\\house_5_15min.csv",
+      "union_table_rows": 12691,
+      "channels": {
+        "aggregate_active_w": {
+          "nominal_expected_samples_per_bin": 900,
+          "bins_in_union_table": 12691,
+          "bins_with_no_observations": 2,
+          "bins_with_any_observations": 12689,
+          "bins_at_or_above_nominal_count": 12534,
+          "mean_observed_count": 898.7323299976362,
+          "median_observed_count": 901.0,
+          "mean_nominal_coverage_ratio": 0.9985914777751513,
+          "median_nominal_coverage_ratio": 1.001111111111111,
+          "maximum_nominal_coverage_ratio": 1.001111111111111
+        },
+        "toaster": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 12691,
+          "bins_with_no_observations": 5979,
+          "bins_with_any_observations": 6712,
+          "bins_at_or_above_nominal_count": 81,
+          "mean_observed_count": 77.68150657946576,
+          "median_observed_count": 145.0,
+          "mean_nominal_coverage_ratio": 0.5178767105297717,
+          "median_nominal_coverage_ratio": 0.9666666666666667,
+          "maximum_nominal_coverage_ratio": 1.0
+        },
+        "kettle": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 12691,
+          "bins_with_no_observations": 5979,
+          "bins_with_any_observations": 6712,
+          "bins_at_or_above_nominal_count": 87,
+          "mean_observed_count": 77.6814277834686,
+          "median_observed_count": 145.0,
+          "mean_nominal_coverage_ratio": 0.5178761852231241,
+          "median_nominal_coverage_ratio": 0.9666666666666667,
+          "maximum_nominal_coverage_ratio": 1.0
+        },
+        "microwave": {
+          "nominal_expected_samples_per_bin": 150,
+          "bins_in_union_table": 12691,
+          "bins_with_no_observations": 11,
+          "bins_with_any_observations": 12680,
+          "bins_at_or_above_nominal_count": 678,
+          "mean_observed_count": 146.5247025451107,
+          "median_observed_count": 148.0,
+          "mean_nominal_coverage_ratio": 0.9768313503007381,
+          "median_nominal_coverage_ratio": 0.9866666666666667,
+          "maximum_nominal_coverage_ratio": 1.0
+        }
+      }
+    }
+  ]
+}

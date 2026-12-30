@@ -1,0 +1,6 @@
+{
+  "archive_path": "ukdale.zip",
+  "houses": [1, 2, 5],
+  "output_path": "results/data/ukdale_timestamp_audit.json",
+  "chunk_rows": 500000
+}
