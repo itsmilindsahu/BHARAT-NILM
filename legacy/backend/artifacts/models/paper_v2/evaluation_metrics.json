@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "dataset": "C:\\Work\\BHARAT-ENERGY-AI\\backend\\data\\uk_dale.csv",
+    "n_rows_15min": 533,
+    "n_train": 426,
+    "n_test": 107,
+    "split_index": 426,
+    "split": "chronological 80/20",
+    "sampling": "15-minute mean",
+    "source_households": 0,
+    "source_note": "Existing synthetic single-household proxy; not the paper's described 12-class Markov dataset.",
+    "rf_features": [
+      "aggregate",
+      "delta",
+      "delta2",
+      "roll_mean_1h",
+      "roll_mean_3h",
+      "roll_std_1h"
+    ],
+    "anomaly_features": [
+      "stratum_z"
+    ],
+    "lstm_history_steps": 24,
+    "lstm_horizon_steps": 24,
+    "lstm_scaler_fit_rows": 426,
+    "random_seed": 42
+  },
+  "models": {
+    "rf": {
+      "accuracy": 1.0,
+      "classification_report": {
+        "ac": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 45.0
+        },
+        "fridge": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "geyser": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 16.0
+        },
+        "tv": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "washing_machine": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 18.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 107.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 107.0
+        }
+      },
+      "classes": [
+        "ac",
+        "fridge",
+        "geyser",
+        "tv",
+        "washing_machine"
+      ],
+      "confusion_matrix": [
+        [
+          45,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      ],
+      "n_test": 107,
+      "task": "dominant-appliance classification (five available labels)"
+    },
+    "xgboost": {
+      "rmse_w": 31.428372785411007,
+      "mae_w": 13.934779853226614,
+      "nrmse_by_mean": 0.03494436651904639,
+      "energy_error_fraction": 0.0008173398119534137,
+      "n_test": 107,
+      "task": "current dominant-channel power (W)"
+    },
+    "logreg_anomaly": {
+      "accuracy": 0.7757009345794392,
+      "classification_report": {
+        "0": {
+          "precision": 0.7757009345794392,
+          "recall": 1.0,
+          "f1-score": 0.8736842105263158,
+          "support": 83.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 24.0
+        },
+        "accuracy": 0.7757009345794392,
+        "macro avg": {
+          "precision": 0.3878504672897196,
+          "recall": 0.5,
+          "f1-score": 0.4368421052631579,
+          "support": 107.0
+        },
+        "weighted avg": {
+          "precision": 0.6017119399074154,
+          "recall": 0.7757009345794392,
+          "f1-score": 0.6777176586325627,
+          "support": 107.0
+        }
+      },
+      "n_test": 107,
+      "alert_rule": "stratum z-score > 2.0 (paper equation); LR probability is also retained as a diagnostic",
+      "threshold_rule_fires": 0,
+      "z_threshold_classification_report": {
+        "0": {
+          "precision": 0.7757009345794392,
+          "recall": 1.0,
+          "f1-score": 0.8736842105263158,
+          "support": 83.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 24.0
+        },
+        "accuracy": 0.7757009345794392,
+        "macro avg": {
+          "precision": 0.3878504672897196,
+          "recall": 0.5,
+          "f1-score": 0.4368421052631579,
+          "support": 107.0
+        },
+        "weighted avg": {
+          "precision": 0.6017119399074154,
+          "recall": 0.7757009345794392,
+          "f1-score": 0.6777176586325627,
+          "support": 107.0
+        }
+      }
+    },
+    "hmm": {
+      "state_distribution": {
+        "0": 40,
+        "1": 39,
+        "2": 28
+      },
+      "accuracy": null,
+      "accuracy_status": "not calculable: supplied dataset has no ground-truth standby/normal/peak labels",
+      "n_test": 107
+    },
+    "lstm": {
+      "rmse_w": 295.31183491895365,
+      "mae_w": 218.57468364394714,
+      "nrmse_by_mean": 0.2697266283690331,
+      "energy_error_fraction": 0.029237792094268005,
+      "n_test": 107,
+      "task": "aggregate power 24 \u00d7 15-minute steps ahead",
+      "n_train_sequences": 379,
+      "n_test_sequences": 107
+    }
+  },
+  "limitations": [
+    "This is a paper-method proxy run, not an exact Table 2 reproduction: the provided data are five-class, one-minute synthetic data and lack the paper's 12-class Markov generator and household IDs.",
+    "HMM accuracy cannot be calculated without ground-truth regime labels.",
+    "The paper does not specify a complete regression target/metric aggregation protocol; XGBoost is evaluated on dominant-channel power and LSTM on the stated 24-step aggregate forecast."
+  ]
+}

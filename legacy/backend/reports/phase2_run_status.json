@@ -1,0 +1,45 @@
+{
+  "status": "proxy_run_completed",
+  "training_command": "python -m nilm_paper.train",
+  "environment": ".venv-paper",
+  "environment_check": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "xgboost": "2.1.4",
+    "hmmlearn": "0.3.3",
+    "torch": "2.6.0+cpu",
+    "python-multipart": "0.0.20",
+    "legacy_venv312": "still incomplete; not modified"
+  },
+  "preprocessed_data": {
+    "source": "backend/data/uk_dale.csv",
+    "complete_15min_intervals": 533,
+    "train_intervals": 426,
+    "test_intervals": 107,
+    "split": "chronological 80/20",
+    "label_counts": {
+      "ac": 205,
+      "fridge": 140,
+      "geyser": 96,
+      "washing_machine": 72,
+      "tv": 20
+    },
+    "model_metrics": "backend/artifacts/models/paper_v2/evaluation_metrics.json",
+    "metric_values": {
+      "rf_accuracy": 1.0,
+      "xgboost_rmse_w": 31.428372785411007,
+      "xgboost_mae_w": 13.934779853226614,
+      "xgboost_nrmse_by_mean": 0.03494436651904639,
+      "xgboost_energy_error_fraction": 0.0008173398119534137,
+      "logreg_anomaly_accuracy": 0.7757009345794392,
+      "hmm_accuracy": null,
+      "lstm_rmse_w": 295.31183491895365,
+      "lstm_mae_w": 218.57468364394714,
+      "lstm_nrmse_by_mean": 0.2697266283690331,
+      "lstm_energy_error_fraction": 0.029237792094268005
+    },
+    "reason_hmm_accuracy_null": "No ground-truth regime labels in supplied data."
+  }
+}

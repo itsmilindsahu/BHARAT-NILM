@@ -1,0 +1,12 @@
+# Python 3.12; install this file in a clean virtual environment.
+numpy==2.2.6
+scipy==1.15.2
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==2.1.4
+hmmlearn==0.3.3
+torch==2.6.0
+joblib==1.4.2
+fastapi==0.115.8
+uvicorn==0.34.0
+python-multipart==0.0.20
